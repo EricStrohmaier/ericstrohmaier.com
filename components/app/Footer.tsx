@@ -55,6 +55,12 @@ export default function Footer() {
               {tool.label}
             </Link>
           ))}
+          <a
+            href="https://mydigitalcalender.com"
+            className="text-foreground/55 transition-colors hover:text-foreground"
+          >
+            My Digital Calendar
+          </a>
           <span className="text-foreground/15" aria-hidden>
             |
           </span>
